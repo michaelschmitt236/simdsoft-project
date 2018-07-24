@@ -34,7 +34,7 @@
 #include "audio/android/AudioCache.h"
 #include "platform/CCFileUtils.h"
 #include "audio/android/AudioDecoderManager.h"
-#include "audio/android/Audiodecoder.h"
+#include "audio/android/AudioDecoder.h"
 
 #define VERY_VERY_VERBOSE_LOGGING
 #ifdef VERY_VERY_VERBOSE_LOGGING
